@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "module": "esnext",
+    "target": "es2017",
+    "moduleResolution": "bundler",
+    "lib": ["dom", "es2015"],
+    "declaration": true, // Gera arquivos .d.ts (types)
+    "outDir": "./dist", // Onde os arquivos finais vão ficar
+    "jsx": "react",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true
+  },
+  "include": ["src"]
+}

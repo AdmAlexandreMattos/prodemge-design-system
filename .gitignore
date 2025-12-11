@@ -1,0 +1,31 @@
+# Dependências
+node_modules/
+package-lock.json
+
+# Builds e Distribuição (Stencil/Angular/React/Vue)
+dist/
+www/
+loader/
+build/
+out-tsc/
+.output/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Caches e Temporários
+.stencil/
+.angular/
+.vite/
+.cache/
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Storybook
+storybook-static/

@@ -1,0 +1,25 @@
+{
+  "name": "prodemge-ui-angular",
+  "version": "0.0.1",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "prodemge-ui": "file:../prodemge-ui"
+  },
+  "peerDependencies": {
+    "@angular/core": ">=16.0.0",
+    "@angular/common": ">=16.0.0",
+    "rxjs": "^6.5.3 || ^7.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@angular/core": "^16.0.0",
+    "@angular/common": "^16.0.0",
+    "rxjs": "^7.4.0",
+    "zone.js": "~0.13.0"
+  }
+}

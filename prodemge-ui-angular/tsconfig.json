@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es2015",
+    "lib": ["dom", "es2017"],
+    "declaration": true,
+    "outDir": "./dist",
+    "experimentalDecorators": true, // Angular precisa disso
+    "emitDecoratorMetadata": true, // Angular precisa disso
+    "skipLibCheck": true,
+    "strict": false // Angular às vezes reclama de strict mode em libs geradas
+  },
+  "include": ["src"]
+}
